@@ -1,0 +1,6 @@
+// The only file you need to edit before running on your own iPhone.
+// Apple requires this identifier to be unique, so use something of your own.
+APP_ID = com.retype.app
+
+// Your team ID (Xcode fills this in if you pick a team under Signing & Capabilities instead).
+DEVELOPMENT_TEAM =
