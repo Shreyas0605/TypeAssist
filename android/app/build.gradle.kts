@@ -11,8 +11,8 @@ android {
         applicationId = "com.retype.keyboard"
         minSdk = 26
         targetSdk = 34
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.1.1"
     }
 
     // A throwaway key, so builds from Android Studio or GitHub install over the APK that came with this
