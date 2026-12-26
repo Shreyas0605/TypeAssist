@@ -1,6 +1,6 @@
 import Foundation
 
-/// Read-only 4-gram language model, memory-mapped from en.lm (the same file the Android app uses).
+/// Read-only 4-gram language model, memory-mapped from en.bin (the same data as en.lm in the Android app; Xcode would compile a .lm file as Lex).
 ///
 /// Nothing here is a hand-written prediction: every probability was estimated from real text, see
 /// model/README.md. Word ids are alphabetical, so words that share a prefix form one id range.

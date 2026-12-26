@@ -45,7 +45,7 @@
 		D437CF912EE50402E682BBE5 /* KeyLayouts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EF8538881E1247AFC75FDC9 /* KeyLayouts.swift */; };
 		D71BD7E96A592324089FC603 /* EmojiPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DF6CCA467D1DF7115B6162B /* EmojiPanelView.swift */; };
 		DB0F797E6E0AAE2CE4204E84 /* VoiceRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E11B0401390A42F6A8A0808 /* VoiceRecorder.swift */; };
-		DB803B6FB591D02041CBE8F9 /* en.lm in Resources */ = {isa = PBXBuildFile; fileRef = 4876F48E75C7E46BE299765B /* en.lm */; };
+		DB803B6FB591D02041CBE8F9 /* en.bin in Resources */ = {isa = PBXBuildFile; fileRef = 4876F48E75C7E46BE299765B /* en.bin */; };
 		EA50EBB46EC39D50339F420B /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E724572251657D7B49F88EF /* Settings.swift */; };
 /* End PBXBuildFile section */
 
@@ -83,7 +83,7 @@
 		32D2CECAF86E0D31693C1C35 /* SpeakController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SpeakController.swift; sourceTree = "<group>"; };
 		3E724572251657D7B49F88EF /* Settings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
 		478659E9E1C1DE6085637273 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		4876F48E75C7E46BE299765B /* en.lm */ = {isa = PBXFileReference; includeInIndex = 1; path = en.lm; sourceTree = "<group>"; };
+		4876F48E75C7E46BE299765B /* en.bin */ = {isa = PBXFileReference; includeInIndex = 1; path = en.bin; sourceTree = "<group>"; };
 		5DD06E7FEBFCD50961F03589 /* Config.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
 		5E11B0401390A42F6A8A0808 /* VoiceRecorder.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VoiceRecorder.swift; sourceTree = "<group>"; };
 		64733AC043732D3A5068C9CC /* LanguageModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LanguageModel.swift; sourceTree = "<group>"; };
@@ -178,7 +178,7 @@
 				6A04687D07B84EABF94E60A3 /* VoiceLink.swift */,
 				B98A93D5080ACD28B3110AA4 /* WaveView.swift */,
 				0E2C3B966270D6BDA5E6BB9A /* PrivacyInfo.xcprivacy */,
-				4876F48E75C7E46BE299765B /* en.lm */,
+				4876F48E75C7E46BE299765B /* en.bin */,
 				12675C48607FBC5B662807AE /* emoji.txt */,
 			);
 			name = Shared;
@@ -286,7 +286,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				189A57A0FC9A2BF9A5B96D6D /* PrivacyInfo.xcprivacy in Resources */,
-				DB803B6FB591D02041CBE8F9 /* en.lm in Resources */,
+				DB803B6FB591D02041CBE8F9 /* en.bin in Resources */,
 				5C0909A35F746610505434B6 /* emoji.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

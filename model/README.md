@@ -43,4 +43,4 @@ Emoji come from unicode-emoji-json (MIT, Unicode data).
 2. `pip install wordfreq symspellpy codespell better-profanity numpy`
 3. `python train/1_corpus.py`, then `python train/2_prepare.py`
 4. Build [KenLM](https://github.com/kpu/kenlm) and run `lmplz -o 4 --prune 0 1 1 2 --limit_vocab_file vocab.txt < train.txt > lm.arpa`
-5. `python train/3_pack.py 0.2`, then copy `en.lm` to `android/app/src/main/assets` and `ios/Shared`
+5. `python train/3_pack.py 0.2`, then copy `en.lm` to `android/app/src/main/assets`, and to `ios/Shared` as `en.bin`

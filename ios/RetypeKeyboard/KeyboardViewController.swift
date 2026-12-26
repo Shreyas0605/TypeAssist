@@ -47,7 +47,7 @@ final class KeyboardViewController: UIInputViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        if let path = Bundle.main.path(forResource: "en", ofType: "lm"), let lm = LanguageModel(path: path) {
+        if let path = Bundle.main.path(forResource: "en", ofType: "bin"), let lm = LanguageModel(path: path) {
             let folder = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first
             if let folder = folder { try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true) }
             predictor = Predictor(lm, UserHistory(file: folder?.appendingPathComponent("words.txt")))
