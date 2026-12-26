@@ -366,7 +366,7 @@
 		320510B22B924964EBFFFD1C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				APPLICATION_EXTENSION_API_ONLY = NO;
+				APPLICATION_EXTENSION_API_ONLY = YES;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = RetypeKeyboard/Info.plist;
@@ -516,7 +516,7 @@
 		8E90BB7C2E055FED247B5B2E /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				APPLICATION_EXTENSION_API_ONLY = NO;
+				APPLICATION_EXTENSION_API_ONLY = YES;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = RetypeKeyboard/Info.plist;
